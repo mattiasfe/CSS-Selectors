@@ -1,0 +1,65 @@
+.container {
+    display: grid;
+    grid-template-rows: repeat(5, 5em); 
+    grid-template-columns: repeat(5, 5em); 
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.box {
+    width: 100%;
+    height: 100%;
+    border-top: 1px solid;
+    border-left: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box; 
+    background-color: rgb(173, 72, 72);
+}
+
+
+.box:nth-child(5n) { 
+    border-right: 1px solid; 
+} 
+.box:nth-last-child(-n+5) { 
+    border-bottom: 1px solid; 
+} 
+ .container :nth-last-child(13){
+    border: 5px solid lightgreen;
+    place-self: center;
+    padding: 5px;
+}
+.container :nth-last-child(7){
+    border: 3px solid rgb(206, 240, 128);
+    place-self: center;
+    padding: 5px;
+}
+.container :nth-last-child(10){
+    border: 7px solid violet;
+    place-self: center;
+    padding: 5px;
+}
+.container :nth-last-child(15){
+    border: 6px solid rgb(0, 19, 128);
+    place-self: center;
+    padding: 5px;
+}  
+
+div :hover {
+    background-color: cadetblue;
+    font-size: 2em;
+    border-radius: 30%;
+    transition: 1s;
+    cursor:crosshair;
+}
+
+div :active {
+    background-color: blue;
+}
+
+
+
